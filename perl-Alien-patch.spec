@@ -8,7 +8,7 @@ Summary:	Alien::patch - Find or build patch
 Summary(pl.UTF-8):	Alien::patch - znajdowanie lub budowanie polecenia patch
 Name:		perl-Alien-patch
 Version:	0.15
-Release:	1
+Release:	2
 # same as perl
 License:	GPL v1+ or Artistic
 Group:		Development/Languages/Perl
@@ -30,7 +30,6 @@ BuildRequires:	perl-Test2-Suite >= 0.000060
 %endif
 Requires:	patch
 Requires:	perl-Alien-Base >= 0.038
-BuildArch:	noarch
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
 
 # no binary code, but installs to platform dependent directories
