@@ -8,7 +8,7 @@ Summary:	Alien::patch - Find or build patch
 Summary(pl.UTF-8):	Alien::patch - znajdowanie lub budowanie polecenia patch
 Name:		perl-Alien-patch
 Version:	0.15
-Release:	2
+Release:	3
 # same as perl
 License:	GPL v1+ or Artistic
 Group:		Development/Languages/Perl
